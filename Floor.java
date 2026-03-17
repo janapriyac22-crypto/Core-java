@@ -1,0 +1,4 @@
+class Floor{
+
+	int floorId;
+}
